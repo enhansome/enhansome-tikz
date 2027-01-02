@@ -19,7 +19,7 @@
             "open_issues": 5,
             "owner": "MartinThoma",
             "repo": "LaTeX-examples",
-            "stars": 1693,
+            "stars": 1692,
             "topics": [
               "latex",
               "mathematics",
@@ -74,7 +74,7 @@
             "open_issues": 0,
             "owner": "walmes",
             "repo": "Tikz",
-            "stars": 492,
+            "stars": 487,
             "topics": [
               "gallery",
               "latex",
@@ -121,7 +121,7 @@
             "open_issues": 0,
             "owner": "opentikz",
             "repo": "opentikz",
-            "stars": 251,
+            "stars": 256,
             "topics": [
               "agents",
               "ai",
@@ -152,7 +152,7 @@
             "open_issues": 7,
             "owner": "FriendlyUser",
             "repo": "LatexDiagrams",
-            "stars": 210,
+            "stars": 209,
             "topics": [
               "diagrams",
               "latex",
@@ -177,7 +177,7 @@
             "open_issues": 0,
             "owner": "alemelis",
             "repo": "tikz_drawings",
-            "stars": 59,
+            "stars": 58,
             "topics": [
               "latex",
               "tikz"
@@ -207,7 +207,7 @@
             "open_issues": 87,
             "owner": "HarisIqbal88",
             "repo": "PlotNeuralNet",
-            "stars": 25125,
+            "stars": 25153,
             "topics": [
               "deep-neural-networks",
               "latex"
@@ -227,11 +227,11 @@
             "id": 163348528,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-22T18:29:10Z",
-            "open_issues": 53,
+            "last_commit": "2026-12-08T05:17:59Z",
+            "open_issues": 59,
             "owner": "varkor",
             "repo": "quiver",
-            "stars": 3644,
+            "stars": 3643,
             "topics": [
               "category-theory",
               "commutative",
@@ -265,7 +265,7 @@
             "open_issues": 135,
             "owner": "nschloe",
             "repo": "tikzplotlib",
-            "stars": 2588,
+            "stars": 2586,
             "topics": [
               "latex",
               "matplotlib",
@@ -292,7 +292,7 @@
             "open_issues": 1,
             "owner": "xinychen",
             "repo": "awesome-latex-drawing",
-            "stars": 2068,
+            "stars": 2074,
             "topics": [
               "latex",
               "machine-learning"
@@ -313,10 +313,10 @@
             "language": "MATLAB",
             "license": "BSD-2-Clause",
             "last_commit": "2026-05-31T18:16:01Z",
-            "open_issues": 264,
+            "open_issues": 265,
             "owner": "matlab2tikz",
             "repo": "matlab2tikz",
-            "stars": 1773,
+            "stars": 1781,
             "topics": [
               "latex",
               "matlab",
@@ -344,7 +344,7 @@
             "open_issues": 0,
             "owner": "negrinho",
             "repo": "sane_tikz",
-            "stars": 432,
+            "stars": 434,
             "topics": [
               "diagrams",
               "latex",
@@ -402,7 +402,7 @@
             "open_issues": 13,
             "owner": "jbn",
             "repo": "itikz",
-            "stars": 63,
+            "stars": 64,
             "topics": [
               "ipython-magic",
               "ipython-notebook",
@@ -420,7 +420,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T18:21:43.252Z",
+    "last_updated": "2027-01-02T03:39:26.761Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome TikZ documentations, libraries and resources",
@@ -429,10 +429,10 @@
       "language": null,
       "license": null,
       "last_commit": "2026-07-14T00:03:25Z",
-      "open_issues": 0,
+      "open_issues": 1,
       "owner": "xiaohanyu",
       "repo": "awesome-tikz",
-      "stars": 1824,
+      "stars": 1831,
       "topics": [
         "awesome",
         "awesome-list",
